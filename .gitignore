@@ -7,7 +7,6 @@
 **/*.pyc
 **/*.pyo
 
-**/.vscode/
 **/.idea/
 
 # add backend/dataset/plantGuard and backend/dataset/SVMTrain to .gitignore
@@ -38,3 +37,8 @@ backend/model/disease_classifier_model.h5
 backend/dataset/plantGuard_dataset/disease_classifier_model.h5
 backend/dataset/SVMTrain.zip
 backend/.env
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules

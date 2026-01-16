@@ -12,6 +12,8 @@ from model.user import User
 from model.uploadHistory import UploadHistory
 from flask_jwt_extended import JWTManager
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 app.config['JWT_SECRET_KEY'] = os.getenv("JWT_SECRET_KEY")
